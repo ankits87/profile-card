@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankit Saklani – Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Feather Icons CDN -->
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+
+  <body>
+    <main class="page" role="main">
+
+      <!-- Dark-mode toggle -->
+      <div class="theme-bar">
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <i data-feather="moon" aria-hidden="true"></i>
+          <span class="theme-btn__label">Dark mode</span>
+        </button>
+      </div>
+
+      <!-- Profile card -->
+      <article
+        class="card"
+        aria-label="Profile card for Ankit Saklani"
+      >
+        <!-- Avatar -->
+        <div class="card__avatar-wrap" aria-hidden="true">
+          <img
+            class="card__avatar"
+            src="https://api.dicebear.com/8.x/initials/svg?seed=AS&backgroundColor=6366f1&textColor=ffffff&fontSize=40"
+            alt="Avatar with initials AS"
+            width="96"
+            height="96"
+          />
+        </div>
+
+        <!-- Identity -->
+        <header class="card__header">
+          <h1 class="card__name">Ankit Saklani</h1>
+          <p class="card__role">Full-Stack Developer &amp; Builder</p>
+        </header>
+
+        <!-- Bio -->
+        <p class="card__bio">
+          I craft fast, accessible web experiences and love turning ideas into
+          products. Currently exploring the intersection of design systems and
+          developer tooling.
+        </p>
+
+        <!-- Stats row -->
+        <ul class="card__stats" aria-label="Quick stats">
+          <li class="card__stat">
+            <span class="card__stat-value">42</span>
+            <span class="card__stat-label">Projects</span>
+          </li>
+          <li class="card__stat" aria-hidden="true" role="separator"></li>
+          <li class="card__stat">
+            <span class="card__stat-value">3.2k</span>
+            <span class="card__stat-label">Followers</span>
+          </li>
+          <li class="card__stat" aria-hidden="true" role="separator"></li>
+          <li class="card__stat">
+            <span class="card__stat-value">128</span>
+            <span class="card__stat-label">Commits</span>
+          </li>
+        </ul>
+
+        <!-- Social links -->
+        <nav aria-label="Social media links">
+          <ul class="card__socials" role="list">
+            <li>
+              <a
+                href="https://github.com/ankitsaklani"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile (opens in new tab)"
+              >
+                <i data-feather="github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com/in/ankitsaklani"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile (opens in new tab)"
+              >
+                <i data-feather="linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://twitter.com/ankitsaklani"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter profile (opens in new tab)"
+              >
+                <i data-feather="twitter" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- CTA -->
+        <a
+          href="mailto:ankitsaklani956@gmail.com"
+          class="card__cta"
+          aria-label="Send Ankit an email"
+        >
+          <i data-feather="mail" aria-hidden="true"></i>
+          Say Hello
+        </a>
+      </article>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
