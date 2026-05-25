@@ -31,13 +31,27 @@
         aria-label="Profile card for Ankit Saklani"
       >
         <!-- Avatar -->
-        <div class="card__avatar-wrap" aria-hidden="true">
+        <div class="card__avatar-wrap">
           <img
             class="card__avatar"
             src="https://api.dicebear.com/8.x/initials/svg?seed=AS&backgroundColor=6366f1&textColor=ffffff&fontSize=40"
             alt="Avatar with initials AS"
             width="96"
             height="96"
+          />
+          <button
+            class="card__avatar-edit"
+            aria-label="Change profile photo"
+            title="Change profile photo"
+          >
+            <i data-feather="camera" aria-hidden="true"></i>
+          </button>
+          <input
+            type="file"
+            id="avatar-upload"
+            accept="image/*"
+            capture="environment"
+            hidden
           />
         </div>
 

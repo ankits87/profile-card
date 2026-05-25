@@ -2,6 +2,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   feather.replace({ "stroke-width": 2 });
   initTheme();
+  initAvatarUpload();
 });
 
 /* ── Theme ──────────────────────────────────────────────────── */
@@ -28,6 +29,31 @@ function initTheme() {
 function toggleTheme() {
   const isDark = document.documentElement.dataset.theme === "dark";
   applyTheme(isDark ? "light" : "dark");
+}
+
+/* ── Avatar upload ──────────────────────────────────────────── */
+function initAvatarUpload() {
+  const wrap   = document.querySelector(".card__avatar-wrap");
+  const btn    = document.querySelector(".card__avatar-edit");
+  const input  = document.getElementById("avatar-upload");
+  const avatar = document.querySelector(".card__avatar");
+
+  // Both the wrap and the button trigger the file picker
+  wrap.addEventListener("click", () => input.click());
+
+  // Prevent double-firing when the button itself is clicked
+  btn.addEventListener("click", (e) => e.stopPropagation());
+  btn.addEventListener("click", () => input.click());
+
+  input.addEventListener("change", () => {
+    const file = input.files[0];
+    if (!file) return;
+    const url = URL.createObjectURL(file);
+    avatar.src = url;
+    avatar.alt = "Custom profile photo";
+    // Release the old object URL when the image loads
+    avatar.onload = () => URL.revokeObjectURL(url);
+  });
 }
 
 function applyTheme(theme) {
